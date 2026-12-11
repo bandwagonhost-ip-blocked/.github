@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 348" width="800" height="348" role="img" aria-label="国内外对照着测，四种结果各说明什么" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="348" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">国内外对照着测，四种结果各说明什么</text>
+<text x="40" y="81" font-size="14" font-weight="700" fill="#59636e">国外测</text>
+<text x="110" y="81" font-size="14" font-weight="700" fill="#59636e">国内测</text>
+<text x="290" y="81" font-size="14" font-weight="700" fill="#59636e">说明什么</text>
+<text x="530" y="81" font-size="14" font-weight="700" fill="#59636e">下一步</text>
+<rect x="24" y="96" width="752" height="58" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="24" y="106" width="4" height="38" fill="#9a6700"/>
+<text x="40" y="131" font-size="15" font-weight="700" fill="#1f2328">不通</text>
+<text x="110" y="131" font-size="15" font-weight="700" fill="#1f2328">不通</text>
+<text x="290" y="131" font-size="15" fill="#1f2328">服务器没开机，或被防火墙挡住</text>
+<text x="530" y="131" font-size="14" fill="#59636e">先查 KiwiVM 面板，再查防火墙</text>
+<rect x="24" y="160" width="752" height="58" rx="8" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="24" y="170" width="4" height="38" fill="#cf222e"/>
+<text x="40" y="195" font-size="15" font-weight="700" fill="#1f2328">通</text>
+<text x="110" y="195" font-size="15" font-weight="700" fill="#1f2328">各地全不通</text>
+<text x="290" y="195" font-size="15" font-weight="700" fill="#1f2328">IP 在国内被封</text>
+<text x="530" y="195" font-size="14" fill="#59636e">换个时间再测一次，确认后换 IP</text>
+<rect x="24" y="224" width="752" height="58" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="24" y="234" width="4" height="38" fill="#1a7f37"/>
+<text x="40" y="259" font-size="15" font-weight="700" fill="#1f2328">通</text>
+<text x="110" y="259" font-size="15" font-weight="700" fill="#1f2328">部分地区不通</text>
+<text x="290" y="259" font-size="15" fill="#1f2328">线路拥堵，IP 没问题</text>
+<text x="530" y="259" font-size="14" fill="#59636e">晚高峰更明显，不用换 IP</text>
+<rect x="24" y="288" width="752" height="58" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="24" y="298" width="4" height="38" fill="#1a7f37"/>
+<text x="40" y="323" font-size="15" font-weight="700" fill="#1f2328">通</text>
+<text x="110" y="323" font-size="15" font-weight="700" fill="#1f2328">通，某个端口连不上</text>
+<text x="290" y="323" font-size="15" fill="#1f2328">端口或服务的问题</text>
+<text x="530" y="323" font-size="14" fill="#59636e">查服务是否启动、防火墙是否放行</text>
+</svg>

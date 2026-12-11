@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-label="搬瓦工换 IP 的三种办法" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="290" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">搬瓦工换 IP 的三种办法</text>
+<rect x="24" y="62" width="240" height="208" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="40" y="96" font-size="18" font-weight="700" fill="#1f2328">付费换 IP</text>
+<text x="40" y="124" font-size="16" font-weight="700" fill="#0969da">7.39 美元一次</text>
+<text x="40" y="155" font-size="14" fill="#1f2328">· 被封期间也能申请</text>
+<text x="40" y="181" font-size="14" fill="#1f2328">· 数据都保留</text>
+<text x="40" y="207" font-size="14" fill="#1f2328">· 费用不退</text>
+<line x1="40" y1="226" x2="248" y2="226" stroke="#d1d9e0"/>
+<text x="40" y="251" font-size="14" fill="#59636e">适合：急着用</text>
+<rect x="280" y="62" width="240" height="208" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="296" y="96" font-size="18" font-weight="700" fill="#1f2328">迁移机房</text>
+<text x="296" y="124" font-size="16" font-weight="700" fill="#0969da">免费</text>
+<text x="296" y="155" font-size="14" fill="#1f2328">· IP 连续 7 天不在封锁名单上</text>
+<text x="296" y="181" font-size="14" fill="#1f2328">· 数据不丢，IPv4 会变</text>
+<text x="296" y="207" font-size="14" fill="#1f2328">· 搬硬盘算当月流量</text>
+<line x1="296" y1="226" x2="504" y2="226" stroke="#d1d9e0"/>
+<text x="296" y="251" font-size="14" fill="#59636e">适合：不急，可以等</text>
+<rect x="536" y="62" width="240" height="208" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="552" y="96" font-size="18" font-weight="700" fill="#1f2328">SLA 套餐免费换</text>
+<text x="552" y="124" font-size="16" font-weight="700" fill="#0969da">免费，每两周一次</text>
+<text x="552" y="155" font-size="14" fill="#1f2328">· 只限 ECOMMERCE SLA 套餐</text>
+<text x="552" y="181" font-size="14" fill="#1f2328">· 机房在洛杉矶</text>
+<text x="552" y="207" font-size="14" fill="#1f2328">· 在 KiwiVM 面板或工单申请</text>
+<line x1="552" y1="226" x2="760" y2="226" stroke="#d1d9e0"/>
+<text x="552" y="251" font-size="14" fill="#59636e">适合：已经买了这个套餐</text>
+</svg>

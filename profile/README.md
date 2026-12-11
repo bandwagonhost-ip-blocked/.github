@@ -45,7 +45,7 @@
 </tbody>
 </table>
 
-<img src="images/how-to-judge.png" alt="国内外对照测的四种结果：都不通是服务器的问题，国外通、国内各地全不通才是 IP 被封" width="100%">
+<img src="images/how-to-judge.svg" alt="国内外对照测的四种结果：都不通是服务器的问题，国外通、国内各地全不通才是 IP 被封" width="100%">
 
 *图：四种结果各说明什么。只有“国外通、国内各地全不通”才是 IP 被封。*
 
@@ -113,7 +113,7 @@ ping        不通（5 个包全丢）
 </tbody>
 </table>
 
-<img src="images/change-ip-3-ways.png" alt="搬瓦工换 IP 的三种办法：付费换 7.39 美元一次，迁移机房免费，SLA 套餐每两周免费一次" width="100%">
+<img src="images/change-ip-3-ways.svg" alt="搬瓦工换 IP 的三种办法：付费换 7.39 美元一次，迁移机房免费，SLA 套餐每两周免费一次" width="100%">
 
 *图：三种办法的费用和前提，内容和上面的表一样。*
 
